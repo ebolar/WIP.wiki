@@ -10,3 +10,5 @@ Welcome to the WIP wiki, where I manage the stuff on my plate.
 **Strategy** provides the rules for **Prioritisation**.  **Prioritisation** moves items from one step to the next on the **To-Do** list.
 
 The **Architecture Workbench** operationalises and automates this process.
+
+![Architecture Workbench](https://drive.google.com/file/d/11s8QQ7IYECyXDDGXKW_WLu0uNxmFVcze/view?usp=sharing)
