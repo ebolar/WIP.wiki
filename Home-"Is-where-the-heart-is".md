@@ -11,4 +11,4 @@ Welcome to the WIP wiki, where I manage the stuff on my plate.
 
 The **Architecture Workbench** operationalises and automates this process.
 
-![Architecture Workbench](https://drive.google.com/file/d/11s8QQ7IYECyXDDGXKW_WLu0uNxmFVcze/view?usp=sharing)
+![](https://drive.google.com/file/d/1J8DKpLUOJVWCTfqp6abb9ST2ikOhL1VP/view?usp=sharing)
